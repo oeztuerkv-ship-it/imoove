@@ -595,6 +595,8 @@
       var vehicleEl = document.getElementById("fixpreis-calc-vehicle");
       var submitBtn = document.getElementById("fixpreis-calc-submit");
       var resultEl = document.getElementById("fixpreis-calc-result");
+      var chauffeurEmail = document.getElementById("chauffeur-email");
+      var submitLabel = submitBtn && submitBtn.textContent.trim();
 
       form.addEventListener("submit", function (ev) {
         ev.preventDefault();
@@ -636,11 +638,14 @@
               resultEl.className = "hp-fixpreis-calc-result hp-fixpreis-calc-result--ok";
               resultEl.innerHTML =
                 '<div class="hp-fixpreis-calc-price-row">' +
-                '<span class="hp-fixpreis-calc-price-label">Festpreis</span>' +
+                (chauffeurEmail
+                  ? '<span class="hp-fixpreis-calc-price-label">Voraussichtlicher Festpreis</span>'
+                  : '<span class="hp-fixpreis-calc-price-label">Festpreis</span>') +
                 '<span class="hp-fixpreis-calc-price">' +
                 fmtEuroCalc(quote.priceEur) +
                 "</span></div>" +
-                '<a class="hp-btn-primary hp-fixpreis-calc-book" href="/#jetzt-buchen">In der App buchen</a>';
+                (chauffeurEmail ? "" :
+                  '<a class="hp-btn-primary hp-fixpreis-calc-book" href="/#jetzt-buchen">In der App buchen</a>');
             } else {
               resultEl.className = "hp-fixpreis-calc-result hp-fixpreis-calc-result--warn";
               resultEl.innerHTML =
@@ -661,7 +666,7 @@
           .finally(function () {
             if (submitBtn) {
               submitBtn.disabled = false;
-              submitBtn.textContent = "Preis berechnen";
+              submitBtn.textContent = submitLabel;
             }
           });
       });
@@ -2031,11 +2036,12 @@
     }
 
 (function initChauffeurRequest() {
-  const form = document.getElementById("chauffeur-request");
-  if (!form) return;
+  const emailButton = document.getElementById("chauffeur-email");
+  if (!emailButton) return;
 
-  form.addEventListener("submit", function (event) {
-    event.preventDefault();
+  const form = emailButton.form;
+  emailButton.addEventListener("click", function () {
+    if (!form.reportValidity()) return;
     const details = new FormData(form);
     const date = details.get("date").split("-").reverse().join(".");
     const body = [

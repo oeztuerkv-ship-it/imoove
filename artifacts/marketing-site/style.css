@@ -5095,17 +5095,19 @@
     }
 
 .chauffeur {
-  background: #f5f5f7;
-  color: #1d1d1f;
-  padding: clamp(4rem, 8vw, 8rem) 1.25rem clamp(3rem, 6vw, 6rem);
-  font-family: system-ui, sans-serif;
-  color-scheme: light;
+  background: linear-gradient(90deg, #17191c 8%, #17191ce8 34%, #17191c70 100%),
+    #17191c url("/images/e-klasse-kombi-flughafen.jpg") center 55% / cover no-repeat;
+  color: #fff;
+  padding: clamp(2.5rem, 7vw, 6.5rem) 1.25rem;
 }
 
-.chauffeur-intro {
-  max-width: 62rem;
-  margin: 0 auto clamp(2.5rem, 5vw, 4.5rem);
-  text-align: center;
+.chauffeur-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 31rem);
+  align-items: center;
+  gap: clamp(2rem, 7vw, 7rem);
+  max-width: 77rem;
+  margin-inline: auto;
 }
 
 .chauffeur-name {
@@ -5115,45 +5117,39 @@
 
 .chauffeur h1 {
   margin: 0;
-  font-size: clamp(2.6rem, 7vw, 5.75rem);
-  line-height: 1.02;
+  font-size: clamp(2.65rem, 6vw, 5.3rem);
+  line-height: 1;
   letter-spacing: -.055em;
   text-wrap: balance;
 }
 
 .chauffeur-lead {
-  max-width: 34rem;
-  margin: 1.25rem auto 0;
-  color: #515154;
-  font-size: clamp(1.05rem, 2.4vw, 1.35rem);
+  max-width: 27rem;
+  margin: 1.15rem 0 0;
+  color: #f0f0f1;
+  font-size: clamp(1.05rem, 2vw, 1.3rem);
   line-height: 1.5;
-  text-wrap: balance;
 }
 
 .chauffeur-booking {
-  max-width: 54rem;
-  margin-inline: auto;
-  padding: clamp(1.25rem, 4vw, 2.5rem);
-  border-radius: 1.5rem;
+  padding: clamp(1.25rem, 3vw, 2rem);
+  border-radius: 1.25rem;
   background: #fff;
+  color: #17191c;
+  color-scheme: light;
+  scroll-margin-top: 6rem;
 }
 
 .chauffeur-booking h2 {
-  margin: 0 0 .5rem;
-  font-size: clamp(1.5rem, 4vw, 2rem);
-  letter-spacing: -.03em;
-}
-
-.chauffeur-booking p {
-  margin: 0 0 1.5rem;
-  color: #515154;
+  margin: 0 0 1.25rem;
+  font-size: 1.65rem;
+  letter-spacing: -.035em;
 }
 
 .chauffeur-fields {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 1rem;
-  margin-bottom: 1.25rem;
 }
 
 .chauffeur-fields label {
@@ -5170,38 +5166,64 @@
   min-height: 3rem;
   padding: .5rem .75rem;
   border: 1px solid #86868b;
-  border-radius: .75rem;
+  border-radius: .6rem;
   background: #fff;
   color: inherit;
   font: inherit;
 }
 
-.chauffeur-booking button {
+.chauffeur-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .75rem;
+  margin-top: 1.25rem;
+}
+
+.chauffeur-actions button {
+  flex: 1 1 9rem;
   min-height: 3rem;
-  padding: .65rem 1.15rem;
-  border: 0;
-  border-radius: 999px;
-  background: #1d1d1f;
+  padding: .65rem .85rem;
+  border: 1px solid transparent;
+  border-radius: .6rem;
+  background: var(--ride-red, #d5001c);
   color: #fff;
   font: inherit;
   font-weight: 600;
   cursor: pointer;
 }
 
-.chauffeur-price {
-  display: inline-block;
-  margin-top: 1rem;
-  color: #005bb5;
-  text-decoration: underline;
-  text-underline-offset: .2em;
+.chauffeur-actions button:disabled {
+  opacity: .7;
+  cursor: wait;
+}
+
+.chauffeur-actions .chauffeur-secondary {
+  border-color: #b6b6b9;
+  background: #fff;
+  color: #17191c;
+}
+
+.chauffeur-note {
+  margin: .85rem 0 0;
+  color: #515154;
+  font-size: .85rem;
 }
 
 .chauffeur :focus-visible {
-  outline: 2px solid #005bb5;
+  outline: 2px solid #d5001c;
   outline-offset: 3px;
 }
 
-@media (max-width: 34rem) {
+@media (max-width: 48rem) {
+  .chauffeur-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .chauffeur {
+    background-position: center, center top;
+  }
+}
+
+@media (max-width: 26rem) {
   .chauffeur-fields {
     grid-template-columns: minmax(0, 1fr);
   }

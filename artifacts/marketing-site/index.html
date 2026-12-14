@@ -20,7 +20,7 @@
     rel="stylesheet"
   />
 
-  <link rel="stylesheet" href="/style.css" />
+  <link rel="stylesheet" href="/style.css?v=chauffeur-2" />
   <link rel="stylesheet" href="/home-2026.css?v=20261031-images-2" />
   <link rel="preload" as="image" href="/images/e-klasse-kombi-flughafen.jpg" />
   <link rel="stylesheet" href="/site-2026.css?v=20261031-5" />
@@ -42,7 +42,7 @@
       </a>
 
       <nav class="hp-nav" id="site-primary-nav" aria-label="Hauptnavigation">
-        <a class="hp-nav-link" href="/#jetzt-buchen">Fahrten</a>
+        <a class="hp-nav-link" href="#fahrt-anfragen">Fahrt anfragen</a>
         <a class="hp-nav-link" href="/fixpreise/">Flughafentransfer</a>
         <a class="hp-nav-link" href="/#unternehmen">Geschäftsreisen</a>
         <a class="hp-nav-link" href="/#care">Krankenfahrten</a>
@@ -66,70 +66,36 @@
 
   <main id="main-content">
   <section class="chauffeur" id="top" aria-labelledby="chauffeur-title">
-    <div class="chauffeur-intro">
-      <p class="chauffeur-name">Vedat Öztürk</p>
-      <h1 id="chauffeur-title">Ihr persönlicher Chauffeur.</h1>
-      <p class="chauffeur-lead">Flughafentransfers und geplante Direktfahrten ab Stuttgart und Umgebung. Ich fahre Sie persönlich.</p>
-    </div>
-
-    <div class="chauffeur-booking">
-      <h2>Fahrt anfragen</h2>
-      <p>Für ausgewählte Strecken ist ein Festpreis möglich. Ich bestätige Ihnen den Preis und die Verfügbarkeit vor der Buchung.</p>
-      <form id="chauffeur-request" hidden>
-        <div class="chauffeur-fields">
-          <label>Abholort<input name="pickup" type="text" required maxlength="200" /></label>
-          <label>Ziel<input name="destination" type="text" required maxlength="200" /></label>
-          <label>Datum<input name="date" type="date" required /></label>
-          <label>Uhrzeit<input name="time" type="time" required /></label>
-        </div>
-        <button type="submit">Anfrage per E-Mail</button>
-      </form>
-      <noscript><a href="mailto:info@onroda.de?subject=Chauffeurfahrt%20anfragen">Anfrage per E-Mail</a></noscript>
-      <a class="chauffeur-price" href="/fixpreise/#fixpreis-calculator">Festpreis vorab prüfen <span aria-hidden="true">→</span></a>
-    </div>
-  </section>
-
-  <section class="ride-hero" id="plattform" aria-labelledby="ride-hero-title">
-    <div class="ride-hero-inner">
-      <div class="ride-hero-copy">
-        <div id="homepage-placeholders-root" aria-live="polite"></div>
-        <p class="ride-eyebrow">Stuttgart · Esslingen · Baden-Württemberg</p>
-        <h2 id="ride-hero-title">Deine Fahrt.<br><em>Einfach geregelt.</em></h2>
-        <p class="ride-hero-lead">Taxi vermitteln. Flughafentransfers zum Pauschalpreis. Geschäftsreisen entspannt organisieren.</p>
-        <div class="ride-booking-card" aria-label="Fahrt planen">
-          <div class="ride-booking-top"><span class="ride-car-icon" aria-hidden="true">↗</span><strong>Wohin darf es gehen?</strong></div>
-          <p>Jetzt los oder im Voraus planen: Buche deine Fahrt direkt in der ONRODA App.</p>
-          <a class="ride-primary" href="#jetzt-buchen">Fahrt in der App buchen <span aria-hidden="true">↗</span></a>
-          <a class="ride-quote-link" href="/fixpreise/">Flughafen-Pauschalpreis prüfen <span aria-hidden="true">→</span></a>
-        </div>
-        <p class="ride-availability">Vermittlung in ganz Baden-Württemberg. Verfügbarkeit abhängig von Ort und Zeitpunkt.</p>
-        <a class="ride-apple-badge" href="https://apps.apple.com/de/app/onroda/id6773487513" target="_blank" rel="noopener noreferrer" aria-label="ONRODA im App Store herunterladen"><img src="/app-store-badge-de.svg" width="120" height="40" alt="Laden im App Store" /></a>
+    <div class="chauffeur-layout">
+      <div class="chauffeur-intro">
+        <p class="chauffeur-name">Vedat Öztürk · Stuttgart</p>
+        <h1 id="chauffeur-title">Ihr persönlicher Chauffeur.</h1>
+        <p class="chauffeur-lead">Flughafentransfers und geplante Direktfahrten ab Stuttgart und Umgebung.</p>
       </div>
-      <div class="ride-hero-visual">
-        <img class="ride-hero-photo" src="/images/e-klasse-kombi-flughafen.jpg" width="1536" height="1024" alt="Schwarze Mercedes-Benz E-Klasse als Kombi in einer Flughafen-Szene" fetchpriority="high" decoding="async" />
-        <div class="ride-photo-note">Illustration · Fahrzeug nach Verfügbarkeit</div>
-        <div class="ride-trip-preview" aria-label="Illustrative Vorschau der Kundenansicht">
-          <div class="ride-trip-map" aria-hidden="true">
-            <span class="ride-map-road ride-map-road-a"></span><span class="ride-map-road ride-map-road-b"></span><span class="ride-map-road ride-map-road-c"></span>
-            <svg class="ride-map-route" viewBox="0 0 260 145" fill="none"><path d="M37 114H102V49H203" stroke="#d5001c" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="203" cy="49" r="8" fill="#d5001c" stroke="white" stroke-width="4"/><rect x="29" y="102" width="17" height="27" rx="5" fill="#202326" stroke="white" stroke-width="3"/></svg>
-            <span class="ride-preview-label">App-Vorschau</span>
+
+      <div class="chauffeur-booking" id="fahrt-anfragen">
+        <h2>Fahrt planen</h2>
+        <form id="fixpreis-calc-form" hidden>
+          <div class="chauffeur-fields">
+            <label>Abholort<input id="fixpreis-calc-from" name="pickup" type="text" required maxlength="200" /></label>
+            <label>Ziel<input id="fixpreis-calc-to" name="destination" type="text" required maxlength="200" /></label>
+            <label>Datum<input name="date" type="date" required /></label>
+            <label>Uhrzeit<input name="time" type="time" required /></label>
           </div>
-          <div class="ride-trip-info"><span class="ride-trip-dot" aria-hidden="true"></span><div><strong>Fahrer unterwegs</strong><span>Standort &amp; Ankunft im Blick</span></div><span class="ride-trip-arrow" aria-hidden="true">↗</span></div>
-        </div>
+          <div class="chauffeur-actions">
+            <button type="submit" id="fixpreis-calc-submit">Festpreis prüfen</button>
+            <button type="button" class="chauffeur-secondary" id="chauffeur-email">Per E-Mail anfragen</button>
+          </div>
+          <p class="chauffeur-note">Für geeignete Strecken. Preis und Verfügbarkeit bestätige ich persönlich.</p>
+        </form>
+        <div class="hp-fixpreis-calc-result" id="fixpreis-calc-result" hidden role="status"></div>
+        <noscript><a href="mailto:info@onroda.de?subject=Chauffeurfahrt%20anfragen">Fahrt per E-Mail anfragen</a></noscript>
       </div>
-    </div>
-  </section>
-
-  <section class="ride-region" aria-label="Unser Vermittlungsangebot">
-    <div class="ride-region-inner">
-      <div><span class="ride-region-symbol" aria-hidden="true">⌖</span><p><strong>Stuttgart &amp; Esslingen</strong><span>In deiner Region unterwegs.</span></p></div>
-      <div><span class="ride-region-symbol" aria-hidden="true">↗</span><p><strong>Ganz Baden-Württemberg</strong><span>Fahrten regional vermitteln.</span></p></div>
-      <div><span class="ride-region-symbol" aria-hidden="true">✈</span><p><strong>Flughafen zum Pauschalpreis</strong><span>Preis vor der Buchung prüfen.</span></p></div>
     </div>
   </section>
 
   <section class="ride-occasions" id="services" aria-labelledby="ride-occasions-title">
-    <div class="ride-section-heading"><div><p class="ride-eyebrow">Unterwegs mit ONRODA</p><h2 id="ride-occasions-title">Für jeden Anlass die passende Fahrt.</h2></div><a href="#jetzt-buchen">Die App entdecken <span aria-hidden="true">↗</span></a></div>
+    <div class="ride-section-heading"><div><h2 id="ride-occasions-title">Unsere Fahrten</h2></div></div>
     <div class="ride-service-grid">
       <a class="ride-service-card" href="/fixpreise/"><div class="ride-service-image ride-service-image-airport" role="img" aria-label="Flughafentransfer mit Gepäck"></div><div class="ride-service-copy"><div><h3>Flughafentransfer</h3><p>Pauschalpreis vor der Buchung prüfen.</p></div><span aria-hidden="true">↗</span></div></a>
       <a class="ride-service-card" href="#unternehmen"><div class="ride-service-image ride-service-image-business" role="img" aria-label="Geschäftsreisender im Fahrzeug"></div><div class="ride-service-copy"><div><h3>Geschäftsreisen</h3><p>Für Termine, Teams und Gäste.</p></div><span aria-hidden="true">↗</span></div></a>
@@ -1078,7 +1044,7 @@
     </div>
   </div>
 
-  <script src="/script.js?v=20261031-2"></script>
+  <script src="/script.js?v=chauffeur-2"></script>
   <script src="/analytics.js" defer></script>
 </body>
 </html>
