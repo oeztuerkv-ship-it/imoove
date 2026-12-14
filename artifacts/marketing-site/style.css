@@ -4416,7 +4416,7 @@
 
     .hp-footer-main {
       display: grid;
-      grid-template-columns: minmax(280px, 1.35fr) repeat(4, minmax(0, 1fr));
+      grid-template-columns: minmax(220px, 1.35fr) repeat(3, minmax(0, 1fr));
       gap: clamp(1.5rem, 3vw, 2.5rem) clamp(1rem, 2vw, 1.75rem);
       align-items: start;
     }

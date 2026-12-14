@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="google-site-verification" content="1VVjxeyQDYqbFTaErEMn7FRy6eNXDcsmpAsIFYOuAYU" />
-  <!-- Öffentliche API (Partneranfrage). Für lokale Tests z. B. http://127.0.0.1:3000/api setzen. -->
+  <!-- Öffentliche API für die Festpreisprüfung. Für lokale Tests z. B. http://127.0.0.1:3000/api setzen. -->
   <meta name="onroda-public-api-base" content="https://api.onroda.de/api" />
   <link rel="icon" type="image/png" href="/onroda-logo-transparent.png" />
   <title>ONRODA – Persönlicher Chauffeur in Stuttgart</title>
@@ -20,17 +20,12 @@
     rel="stylesheet"
   />
 
-  <link rel="stylesheet" href="/style.css?v=chauffeur-2" />
+  <link rel="stylesheet" href="/style.css?v=chauffeur-3" />
   <link rel="stylesheet" href="/home-2026.css?v=20261031-images-2" />
   <link rel="preload" as="image" href="/images/e-klasse-kombi-flughafen.jpg" />
   <link rel="stylesheet" href="/site-2026.css?v=20261031-5" />
   <script src="/site-navigation.js?v=20261031-3" defer></script>
   <link rel="stylesheet" href="/home-refinement.css?v=20261031-2" />
-  <link rel="stylesheet" href="/onroda-help.css?v=20261101-7" />
-  <script src="/kardelen-knowledge.js?v=20261101-7" defer></script>
-  <script src="/kardelen-engine.js?v=20261101-7" defer></script>
-  <script src="/kardelen-integrations.js?v=20261101-7" defer></script>
-  <script src="/onroda-help.js?v=20261101-7" defer></script>
 </head>
 
 <body class="hp-home-v2 hp-site-v2">
@@ -46,10 +41,8 @@
         <a class="hp-nav-link" href="/fixpreise/">Flughafentransfer</a>
         <a class="hp-nav-link" href="/#unternehmen">Geschäftsreisen</a>
         <a class="hp-nav-link" href="/#care">Krankenfahrten</a>
-        <a class="hp-nav-link hp-nav-partner-mobile" href="/#partner">Partner werden</a>
       </nav>
       <div class="hp-header-actions">
-        <a class="ride-partner-login" href="https://panel.onroda.de/" data-partner-login-gate>Partner-Login</a>
         <a class="ride-header-download" href="/#jetzt-buchen" aria-label="ONRODA App herunterladen"><span class="site-download-full" aria-hidden="true">App herunterladen</span><span class="site-download-short" aria-hidden="true">App laden</span></a>
       </div>
 
@@ -95,7 +88,7 @@
   </section>
 
   <section class="ride-occasions" id="services" aria-labelledby="ride-occasions-title">
-    <div class="ride-section-heading"><div><h2 id="ride-occasions-title">Unsere Fahrten</h2></div></div>
+    <div class="ride-section-heading"><div><h2 id="ride-occasions-title"><span id="fuer-wen">Unsere Fahrten</span></h2></div></div>
     <div class="ride-service-grid">
       <a class="ride-service-card" href="/fixpreise/"><div class="ride-service-image ride-service-image-airport" role="img" aria-label="Flughafentransfer mit Gepäck"></div><div class="ride-service-copy"><div><h3>Flughafentransfer</h3><p>Pauschalpreis vor der Buchung prüfen.</p></div><span aria-hidden="true">↗</span></div></a>
       <a class="ride-service-card" href="#unternehmen"><div class="ride-service-image ride-service-image-business" role="img" aria-label="Geschäftsreisender im Fahrzeug"></div><div class="ride-service-copy"><div><h3>Geschäftsreisen</h3><p>Für Termine, Teams und Gäste.</p></div><span aria-hidden="true">↗</span></div></a>
@@ -178,10 +171,10 @@
     <div class="hp-wrap">
       <div class="hp-enterprise__shell">
         <header class="hp-enterprise__head">
-          <p class="hp-kicker">Für Unternehmen, Hotels &amp; Reisepartner</p>
+          <p class="hp-kicker">Für Unternehmen und Hotels</p>
           <h2 id="unternehmen-title">Geschäftsreisen.<br>Für Teams und Gäste.</h2>
           <p class="hp-enterprise__intro">
-            Flughafentransfers und geschäftliche Fahrten organisieren – für Unternehmen, Hotels und Reisebüros in Baden-Württemberg. Partner-Zugang nach Freigabe.
+            Flughafentransfers und geschäftliche Fahrten organisieren – für Unternehmen, Hotels und Reisebüros in Baden-Württemberg.
           </p>
         </header>
 
@@ -192,7 +185,7 @@
         </ul>
 
         <div class="hp-enterprise__actions">
-          <a class="hp-btn-primary" href="#partner">Geschäftskunden-Anfrage</a>
+          <a class="hp-btn-primary" href="mailto:info@onroda.de?subject=Gesch%C3%A4ftsfahrt%20anfragen">Geschäftsfahrt anfragen</a>
         </div>
       </div>
     </div>
@@ -229,10 +222,6 @@
           <button type="button" class="hp-app-download__tab" role="tab" aria-selected="false" data-app-tab="medical" id="app-tab-medical">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
             Krankenfahrten
-          </button>
-          <button type="button" class="hp-app-download__tab" role="tab" aria-selected="false" data-app-tab="partner" id="app-tab-partner">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z"/><path d="M6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2"/><path d="M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2"/><path d="M10 6h4"/><path d="M10 10h4"/><path d="M10 14h4"/><path d="M10 18h4"/></svg>
-            Partner
           </button>
         </div>
 
@@ -301,7 +290,7 @@
           <li><span>02</span><div><strong>Fahrer verfolgen</strong><p>Status und Ankunft in der App ansehen.</p></div></li>
           <li><span>03</span><div><strong>Fahrtdetails ansehen</strong><p>Informationen und digitale Belege behalten.</p></div></li>
         </ol>
-        <p class="ride-app-overview-note">Taxi, Krankenfahrten und Partner-Angebote in einer App.</p>
+        <p class="ride-app-overview-note">Taxi und Krankenfahrten in der ONRODA App.</p>
       </aside>
 
       <div class="hp-app-download__cta">
@@ -334,446 +323,23 @@
     </div>
   </section>
 
-  <section class="hp-process" id="prozess" aria-labelledby="how-it-works-title">
-    <div class="hp-wrap">
-      <div class="hp-process-head">
-        <h2 id="how-it-works-title">Von der Anfrage bis zum Beleg.</h2>
-        <p>Fünf Schritte, die du in der App nachvollziehen kannst.</p>
-      </div>
-      <ol class="hp-process-steps" id="how-cards-root">
-        <li class="hp-process-step" id="how-card-1">
-          <span class="hp-process-step__num" aria-hidden="true">1</span>
-          <span class="hp-process-step__icon" id="how-card-1-icon" aria-hidden="true">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg>
-          </span>
-          <strong id="how-card-1-title">Buchen</strong>
-          <span id="how-card-1-body">Fahrt online oder per App buchen</span>
-        </li>
-        <li class="hp-process-step" id="how-card-2">
-          <span class="hp-process-step__num" aria-hidden="true">2</span>
-          <span class="hp-process-step__icon" id="how-card-2-icon" aria-hidden="true">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-5Zm0 0a9 9 0 1 1 18 0m0 0v5a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3Z"/></svg>
-          </span>
-          <strong id="how-card-2-title">Vermittlung</strong>
-          <span id="how-card-2-body">Deine Anfrage wird an passende Fahrer vermittelt</span>
-        </li>
-        <li class="hp-process-step" id="how-card-3">
-          <span class="hp-process-step__num" aria-hidden="true">3</span>
-          <span class="hp-process-step__icon" id="how-card-3-icon" aria-hidden="true">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
-          </span>
-          <strong id="how-card-3-title">Fahrer</strong>
-          <span id="how-card-3-body">Fahrer erhält Auftrag in Echtzeit</span>
-        </li>
-        <li class="hp-process-step" id="how-card-4">
-          <span class="hp-process-step__num" aria-hidden="true">4</span>
-          <span class="hp-process-step__icon" id="how-card-4-icon" aria-hidden="true">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/></svg>
-          </span>
-          <strong id="how-card-4-title">Fahrt</strong>
-          <span id="how-card-4-body">Sichere und komfortable Durchführung</span>
-        </li>
-        <li class="hp-process-step" id="how-card-5">
-          <span class="hp-process-step__num" aria-hidden="true">5</span>
-          <span class="hp-process-step__icon" id="how-card-5-icon" aria-hidden="true">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M16 13H8"/><path d="M16 17H8"/><path d="M10 9H8"/></svg>
-          </span>
-          <strong id="how-card-5-title">Abrechnung</strong>
-          <span id="how-card-5-body">Fahrtdetails und digitale Belege</span>
-        </li>
-      </ol>
-    </div>
-  </section>
-
-  <section class="hp-section hp-section--audience" id="fuer-wen" aria-labelledby="fuer-wen-heading">
-    <div class="hp-wrap">
-      <details class="ride-audience-details">
-        <summary><span>Auch für Fahrer und Partner</span><span class="ride-summary-note">Weitere Möglichkeiten entdecken</span></summary>
+  <section class="hp-section hp-section--muted" id="faq" aria-labelledby="chauffeur-faq-title">
+    <div class="hp-wrap" id="prozess">
       <div class="hp-section-head">
-        <h2 id="fuer-wen-heading">Eine Plattform für Fahrer, Fahrgäste und Unternehmen</h2>
-        <p class="hp-sub">Vier Einstiege — eine Plattform für Taxi, Krankenfahrten und Mobilität.</p>
+        <h2 id="chauffeur-faq-title">Vor der Fahrt</h2>
       </div>
-
-      <div class="hp-audience-grid" id="section2-cards">
-        <article class="hp-audience-card hp-audience-card--passengers" id="section2-card-1">
-          <div class="hp-audience-card__body">
-            <div class="hp-card-icon" id="section2-card-1-icon" aria-hidden="true">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
-            </div>
-            <h3 id="section2-card-1-title">Für Fahrgäste</h3>
-            <p id="section2-card-1-body">Einfach buchen, live verfolgen und sicher ankommen.</p>
-            <a class="hp-link hp-audience-card__link" id="section2-card-1-cta" href="#jetzt-buchen">
-              <span class="hp-audience-card__link-label">Mehr erfahren</span>
-              <svg class="hp-audience-card__link-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
-            </a>
-          </div>
-          <div class="hp-audience-card__foot" aria-hidden="true">
-            <div class="hp-audience-card__visual hp-audience-card__visual--passengers">
-              <svg class="hp-audience-card__visual-svg" viewBox="0 0 140 88" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <path d="M18 58 Q48 28 78 42 T118 32" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 5" opacity="0.45"/>
-                <path d="M114 32 L114 22" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-                <circle cx="114" cy="20" r="5" fill="var(--onroda-red)" opacity="0.9"/>
-                <rect x="14" y="50" width="34" height="16" rx="4" stroke="currentColor" stroke-width="2"/>
-                <circle cx="22" cy="68" r="5" stroke="currentColor" stroke-width="2"/>
-                <circle cx="40" cy="68" r="5" stroke="currentColor" stroke-width="2"/>
-              </svg>
-            </div>
-            <div class="hp-audience-card__bottom"></div>
-          </div>
-        </article>
-
-        <article class="hp-audience-card hp-audience-card--medical" id="section2-card-2">
-          <div class="hp-audience-card__body">
-            <div class="hp-card-icon" id="section2-card-2-icon" aria-hidden="true">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
-            </div>
-            <h3 id="section2-card-2-title">Krankenfahrten</h3>
-            <p id="section2-card-2-body">Transportschein scannen, Krankenkasse prüfen, Rollstuhl buchen — digital bis zur Abrechnung.</p>
-            <a class="hp-link hp-audience-card__link" id="section2-card-2-cta" href="#care">
-              <span class="hp-audience-card__link-label">Mehr erfahren</span>
-              <svg class="hp-audience-card__link-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
-            </a>
-          </div>
-          <div class="hp-audience-card__foot" aria-hidden="true">
-            <div class="hp-audience-card__visual hp-audience-card__visual--medical">
-              <svg class="hp-audience-card__visual-svg" viewBox="0 0 140 88" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <rect x="78" y="22" width="40" height="52" rx="6" stroke="currentColor" stroke-width="2" opacity="0.35"/>
-                <path d="M88 36h20M88 44h14M88 52h18" stroke="currentColor" stroke-width="2" stroke-linecap="round" opacity="0.35"/>
-                <path d="M48 58 C48 42 62 30 70 30 C78 30 82 38 70 48 C58 58 48 58 48 58Z" stroke="var(--onroda-red)" stroke-width="2.2" fill="var(--onroda-red)" fill-opacity="0.12"/>
-                <path d="M66 44v8M62 48h8" stroke="var(--onroda-red)" stroke-width="2" stroke-linecap="round"/>
-              </svg>
-            </div>
-            <div class="hp-audience-card__bottom"></div>
-          </div>
-        </article>
-
-        <article class="hp-audience-card hp-audience-card--partner" id="section2-card-3">
-          <div class="hp-audience-card__body">
-            <div class="hp-card-icon" id="section2-card-3-icon" aria-hidden="true">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m11 17 2 2a1 1 0 1 0 3-3"/><path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4"/><path d="m21 3 1 11h-2"/><path d="M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3"/><path d="M3 4h8"/></svg>
-            </div>
-            <h3 id="section2-card-3-title">Partner &amp; Betriebe</h3>
-            <p id="section2-card-3-body">Hotel, Firmenkunden oder Plattformpartner werden und profitieren.</p>
-            <a class="hp-link hp-audience-card__link" id="section2-card-3-cta" href="#partner">
-              <span class="hp-audience-card__link-label">Mehr erfahren</span>
-              <svg class="hp-audience-card__link-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
-            </a>
-          </div>
-          <div class="hp-audience-card__foot" aria-hidden="true">
-            <div class="hp-audience-card__visual hp-audience-card__visual--business">
-              <svg class="hp-audience-card__visual-svg" viewBox="0 0 140 88" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <rect x="48" y="24" width="44" height="52" rx="6" stroke="currentColor" stroke-width="2" opacity="0.35"/>
-                <path d="M58 36h24M58 44h18M58 52h22M58 60h14" stroke="currentColor" stroke-width="2" stroke-linecap="round" opacity="0.35"/>
-                <path d="M28 58h84" stroke="currentColor" stroke-width="1.5" opacity="0.2"/>
-                <rect x="62" y="62" width="28" height="18" rx="4" stroke="var(--onroda-red)" stroke-width="2"/>
-                <path d="M68 68h16" stroke="var(--onroda-red)" stroke-width="2" stroke-linecap="round"/>
-              </svg>
-            </div>
-            <div class="hp-audience-card__bottom"></div>
-          </div>
-        </article>
-
-        <article class="hp-audience-card hp-audience-card--drivers" id="section2-card-4">
-          <div class="hp-audience-card__body">
-            <div class="hp-card-icon" id="section2-card-4-icon" aria-hidden="true">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/><path d="M2 12h20"/></svg>
-            </div>
-            <h3 id="section2-card-4-title">Für Fahrer</h3>
-            <p id="section2-card-4-body">Mehr Aufträge, weniger Leerzeit — Aufträge, Navigation und Abrechnung in einer App.</p>
-            <a class="hp-link hp-audience-card__link" id="section2-card-4-cta" href="#jetzt-buchen">
-              <span class="hp-audience-card__link-label">App entdecken</span>
-              <svg class="hp-audience-card__link-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
-            </a>
-          </div>
-          <div class="hp-audience-card__foot" aria-hidden="true">
-            <div class="hp-audience-card__visual hp-audience-card__visual--drivers">
-              <svg class="hp-audience-card__visual-svg" viewBox="0 0 140 88" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <path d="M20 58 Q50 28 90 38 T120 32" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 5" opacity="0.45"/>
-                <rect x="38" y="46" width="40" height="18" rx="4" stroke="currentColor" stroke-width="2"/>
-                <circle cx="46" cy="66" r="5" stroke="currentColor" stroke-width="2"/>
-                <circle cx="70" cy="66" r="5" stroke="currentColor" stroke-width="2"/>
-                <circle cx="108" cy="28" r="6" fill="var(--onroda-red)" fill-opacity="0.85"/>
-              </svg>
-            </div>
-            <div class="hp-audience-card__bottom"></div>
-          </div>
-        </article>
-      </div>
-      </details>
-    </div>
-  </section>
-
-  <section class="hp-section hp-split-bleed-host" id="partner">
-    <div class="hp-split-bleed">
-      <div class="hp-split-bleed__text">
-        <div class="hp-partner-shell">
-          <div class="hp-partner-side">
-            <p class="hp-kicker">Für Taxiunternehmen, Hotels & Firmen</p>
-            <h2>Gemeinsam unterwegs.</h2>
-            <p class="ride-partner-intro">Du betreibst ein Taxiunternehmen oder möchtest Fahrten für deine Gäste organisieren? Stell uns deinen Betrieb vor. Nach Prüfung erhältst du Zugang zu den passenden Partner-Funktionen.</p>
-            <a class="ride-partner-status" href="/partner/anfrage-status">Schon angefragt? Status prüfen <span aria-hidden="true">→</span></a>
-            <p class="ride-partner-contact">Fragen vorab? <a href="mailto:info@onroda.de">info@onroda.de</a></p>
-          </div>
-
-          <details class="ride-partner-details">
-            <summary>Partneranfrage öffnen <span aria-hidden="true">↗</span></summary>
-          <div class="hp-form-card">
-            <h3>Partneranfrage</h3>
-            <div class="hint hp-partner-flow">
-              <p class="hp-partner-flow__lead"><strong>So funktioniert ONRODA in der Praxis:</strong></p>
-              <p class="hp-partner-flow__steps">
-                Anfrage absenden → Status prüfen → Unterlagen ergänzen → Freigabe erhalten → Partner-Portal nutzen
-              </p>
-              <p>
-                Den aktuellen Bearbeitungsstand können Sie jederzeit mit Ihrer E-Mail-Adresse und Referenz-ID unter
-                <a href="/partner/anfrage-status">Anfragestatus prüfen</a> abrufen.
-              </p>
-              <p class="hp-partner-flow__note">
-                <strong>Wichtig:</strong> Die Statusseite ist keine Anmeldung zum Partner-Portal.
-              </p>
-            </div>
-
-            <form id="partner-form" action="/partner/anfrage-status" method="get" novalidate data-onroda-partner-ajax="1">
-              <div class="hp-partner-form-grid">
-                <!-- Honeypot: nicht ausfüllen (Spam-Schutz). -->
-                <div class="hp-field hp-field--full hp-honeypot" aria-hidden="true">
-                  <label for="partner-hp-company-website">Firmenwebsite</label>
-                  <input
-                    type="text"
-                    id="partner-hp-company-website"
-                    name="hp_company_website"
-                    tabindex="-1"
-                    autocomplete="off"
-                  />
-                </div>
-
-                <div class="hp-field hp-field--full">
-                  <label for="companyType">Art des Unternehmens *</label>
-                  <select id="companyType" required>
-                    <option value="">Bitte wählen</option>
-                    <option value="taxi">Taxiunternehmen</option>
-                    <option value="hotel">Hotel</option>
-                    <option value="medical">Arztpraxis / Klinik</option>
-                    <option value="business">Unternehmen</option>
-                    <option value="insurance">Versicherung / Krankenkasse</option>
-                    <option value="voucher_partner">Veranstalter / Gutschein- &amp; Vertriebspartner</option>
-                    <option value="other">Sonstiges</option>
-                  </select>
-                </div>
-
-                <div class="hp-field">
-                  <label for="companyName">Unternehmensname *</label>
-                  <input id="companyName" type="text" required autocomplete="organization" />
-                </div>
-
-                <div class="hp-field">
-                  <label for="firstName">Ansprechpartner Vorname *</label>
-                  <input id="firstName" type="text" required autocomplete="given-name" />
-                </div>
-
-                <div class="hp-field">
-                  <label for="lastName">Ansprechpartner Nachname *</label>
-                  <input id="lastName" type="text" required autocomplete="family-name" />
-                </div>
-
-                <div class="hp-field">
-                  <label for="businessEmail">E-Mail *</label>
-                  <input
-                    id="businessEmail"
-                    type="email"
-                    required
-                    autocomplete="email"
-                    placeholder="für Rückfragen, Benachrichtigungen und Statusseite"
-                  />
-                </div>
-
-                <div class="hp-field">
-                  <label for="businessPhone">Geschäftliche Telefonnummer *</label>
-                  <input id="businessPhone" type="tel" required autocomplete="tel" />
-                </div>
-
-                <div class="hp-field hp-field--full">
-                  <label for="address">Adresse *</label>
-                  <input id="address" type="text" required autocomplete="street-address" />
-                </div>
-
-                <div class="hp-field hp-field--full">
-                  <div class="hp-loc-grid">
-                    <div class="hp-field">
-                      <label for="postalCode">PLZ *</label>
-                      <input id="postalCode" type="text" required autocomplete="postal-code" />
-                    </div>
-
-                    <div class="hp-field">
-                      <label for="city">Stadt *</label>
-                      <input id="city" type="text" required autocomplete="address-level2" />
-                    </div>
-
-                    <div class="hp-field">
-                      <label for="country">Land *</label>
-                      <select id="country" required autocomplete="country-name">
-                        <option value="Deutschland">Deutschland</option>
-                        <option value="Österreich">Österreich</option>
-                        <option value="Schweiz">Schweiz</option>
-                        <option value="Sonstiges">Sonstiges</option>
-                      </select>
-                    </div>
-                  </div>
-                </div>
-
-                <div class="hp-field">
-                  <label for="region">Einsatzbereich / Region</label>
-                  <input id="region" type="text" placeholder="z. B. Stuttgart, Flughafen, Region" />
-                </div>
-
-                <div id="partner-taxi-fields" class="hp-field hp-field--full" hidden>
-                  <p class="hint">
-                    <strong>Taxiunternehmen:</strong> Die folgenden Angaben sind für die Genehmigung als
-                    Taxibetrieb <strong>Pflicht</strong> (Konzession inkl. PDF, Steuern, Inhaber).
-                  </p>
-                  <div class="hp-partner-form-grid">
-                    <div class="hp-field hp-field--full">
-                      <label for="ownerName">Inhaber / inhabende Person *</label>
-                      <input id="ownerName" type="text" autocomplete="name" />
-                    </div>
-                    <div class="hp-field">
-                      <label for="concessionNumber">Konzessionsnummer *</label>
-                      <input id="concessionNumber" type="text" autocomplete="off" />
-                    </div>
-                    <div class="hp-field hp-field--full">
-                      <p class="hint">
-                        <strong>Nachweise (nur PDF):</strong> Die Dateien werden zusammen mit Ihrer Anfrage
-                        an die Plattform übermittelt und in der Bearbeitung sichtbar. Hochgeladene Unterlagen
-                        können Sie hier nicht mehr entfernen.
-                      </p>
-                    </div>
-                    <div class="hp-field hp-field--full hp-partner-file-field">
-                      <label for="taxi-doc-concession">Konzession (PDF) *</label>
-                      <input
-                        id="taxi-doc-concession"
-                        name="taxi_doc_concession"
-                        type="file"
-                        accept=".pdf,application/pdf"
-                        aria-required="true"
-                      />
-                    </div>
-                    <div class="hp-field hp-field--full hp-partner-file-field">
-                      <label for="taxi-doc-gewerbe">Gewerbeanmeldung (PDF, optional)</label>
-                      <input
-                        id="taxi-doc-gewerbe"
-                        name="taxi_doc_gewerbe"
-                        type="file"
-                        accept=".pdf,application/pdf"
-                      />
-                    </div>
-                    <div class="hp-field hp-field--full hp-partner-file-field">
-                      <label for="taxi-doc-insurance">Versicherung (PDF, optional)</label>
-                      <input
-                        id="taxi-doc-insurance"
-                        name="taxi_doc_insurance"
-                        type="file"
-                        accept=".pdf,application/pdf"
-                      />
-                    </div>
-                    <div class="hp-field">
-                      <label for="taxId">Steuernummer *</label>
-                      <input id="taxId" type="text" autocomplete="off" />
-                    </div>
-                    <div class="hp-field">
-                      <label for="vatId">USt-IdNr. *</label>
-                      <input id="vatId" type="text" autocomplete="off" />
-                    </div>
-                    <div class="hp-field hp-field--full">
-                      <label for="addressLine2">Adresszusatz (optional)</label>
-                      <input id="addressLine2" type="text" autocomplete="address-line2" />
-                    </div>
-                    <div class="hp-field">
-                      <label for="dispoPhone">Dispo-Telefon (optional)</label>
-                      <input id="dispoPhone" type="tel" autocomplete="tel" />
-                    </div>
-                  </div>
-                </div>
-
-                <div class="hp-field hp-field--full">
-                  <label class="hp-checkbox">
-                    <input type="checkbox" id="usesVouchers" />
-                    <span>Wir planen Gutscheine oder Budget-Codes für Fahrgäste / Auftraggeber einzusetzen.</span>
-                  </label>
-                </div>
-
-                <div class="hp-field">
-                  <label for="notes">Hinweise</label>
-                  <textarea id="notes" placeholder="Zusätzliche Informationen"></textarea>
-                </div>
-
-                <div class="hp-field hp-field--full">
-                  <label class="hp-checkbox">
-                    <input type="checkbox" id="privacyAccept" required />
-                    <span
-                      >Ich habe die <a href="/datenschutz" target="_blank" rel="noopener noreferrer">Datenschutzhinweise</a>
-                      zur Kenntnis genommen. *</span
-                    >
-                  </label>
-                </div>
-
-                <div id="partner-form-message" class="hp-form-status" role="status" aria-live="polite"></div>
-
-                <div class="hp-field hp-field--full hp-submit-row">
-                  <button type="submit" class="hp-btn-primary" id="partner-form-submit">Anfrage senden</button>
-                </div>
-              </div>
-            </form>
-          </div>
-          </details>
-        </div>
-      </div>
-
-      <aside class="hp-split-bleed__aside"></aside>
-    </div>
-  </section>
-
-  <section class="hp-section hp-section--muted" id="faq" aria-labelledby="faq-title">
-    <div class="hp-wrap">
-      <div class="hp-section-head">
-        <p class="hp-kicker">Kurz erklärt</p>
-        <h2 id="faq-title">Häufige Fragen</h2>
-        <p class="hp-sub">Das Wichtigste vor deiner Fahrt und deiner Partneranfrage.</p>
-      </div>
-      <div class="hp-faq-layout">
-        <div id="faq-list-root" class="hp-faq-list">
-          <details class="hp-faq-item" id="faq-item-1" open>
-            <summary id="faq-item-1-question">Wie buche ich eine Fahrt?</summary>
-            <p id="faq-item-1-answer">Über die ONRODA App oder über angebundene Partner. Buchung, Fahrerstatus und Fahrtdetails sind digital nachvollziehbar.</p>
-          </details>
-          <details class="hp-faq-item" id="faq-item-2">
-            <summary id="faq-item-2-question">Kann ich Fahrten vorplanen?</summary>
-            <p id="faq-item-2-answer">Ja. Fahrten können sofort oder als Vorbestellung für einen späteren Zeitpunkt geplant werden.</p>
-          </details>
-          <details class="hp-faq-item" id="faq-item-3">
-            <summary id="faq-item-3-question">Wie erhalte ich Belege?</summary>
-            <p id="faq-item-3-answer">Fahrtbelege und Abrechnungen werden digital bereitgestellt und können jederzeit eingesehen oder heruntergeladen werden.</p>
-          </details>
-          <details class="hp-faq-item" id="faq-item-4">
-            <summary id="faq-item-4-question">Für wen ist ONRODA gedacht?</summary>
-            <p id="faq-item-4-answer">ONRODA richtet sich an Fahrgäste, Taxiunternehmen, Partnerbetriebe, Hotels, Unternehmen und Organisationen im Mobilitätsbereich.</p>
-          </details>
-          <details class="hp-faq-item" id="faq-item-5">
-            <summary id="faq-item-5-question">Wie funktioniert die Partner-Anbindung?</summary>
-            <p id="faq-item-5-answer">Partner senden eine Anfrage, werden geprüft und erhalten nach Freigabe Zugang zum Partner-Portal mit eigenen Funktionen und Auswertungen.</p>
-          </details>
-          <details class="hp-faq-item" id="faq-item-6">
-            <summary id="faq-item-6-question">Sind Krankenfahrten über ONRODA möglich?</summary>
-            <p id="faq-item-6-answer">Ja. ONRODA unterstützt Krankenfahrten und digitale Prozesse rund um Dokumentation und Abrechnung.</p>
-          </details>
-          <details class="hp-faq-item" id="faq-item-7">
-            <summary id="faq-item-7-question">Wo ist ONRODA verfügbar?</summary>
-            <p id="faq-item-7-answer">Wir vermitteln Fahrten in Stuttgart, Esslingen, Leinfelden-Echterdingen und ganz Baden-Württemberg. Die Verfügbarkeit hängt von Ort und Zeitpunkt ab.</p>
-          </details>
-        </div>
+      <div class="hp-faq-list">
+        <details class="hp-faq-item">
+          <summary>Wie frage ich eine Fahrt an?</summary>
+          <p>Tragen Sie oben Abholort, Ziel, Datum und Uhrzeit ein. Über die E-Mail-Anfrage schicken Sie mir Ihre Fahrtdaten. Ich melde mich mit der Verfügbarkeit zurück.</p>
+        </details>
+        <details class="hp-faq-item">
+          <summary>Wann steht der Festpreis fest?</summary>
+          <p>Für geeignete Strecken zeigt der Rechner einen voraussichtlichen Festpreis an. Den verbindlichen Preis bestätige ich Ihnen persönlich vor der Buchung.</p>
+        </details>
       </div>
     </div>
   </section>
-
   </main>
   <footer class="hp-footer">
     <div class="hp-wrap">
@@ -783,7 +349,7 @@
             <img class="hp-brand-logo hp-brand-logo--footer" src="/onroda-logo-transparent.png" width="196" height="74" alt="ONRODA" loading="lazy" />
           </a>
           <p class="hp-footer-text">
-            Taxi, Flughafentransfers, Geschäftsreisen und Krankenfahrten — wir vermitteln in Stuttgart, Esslingen und ganz Baden-Württemberg.
+            Persönliche Chauffeurfahrten ab Stuttgart und Umgebung.
           </p>
           <a class="hp-footer-contact-mail" href="mailto:info@onroda.de">info@onroda.de</a>
           <a class="hp-footer-instagram" href="https://www.instagram.com/onroda_taxi/" target="_blank" rel="noopener noreferrer" aria-label="ONRODA auf Instagram">
@@ -817,7 +383,6 @@
             <li><a href="/#jetzt-buchen">App herunterladen</a></li>
             <li><a href="/#services">Leistungen</a></li>
             <li><a href="/#prozess">Ablauf</a></li>
-            <li><a href="/#fuer-wen">Für wen</a></li>
           </ul>
         </div>
 
@@ -827,27 +392,15 @@
             <li><a href="/#unternehmen">Firmenkunden</a></li>
             <li><a href="/#care">Krankenfahrten</a></li>
             <li><a href="/#unternehmen">Hotels</a></li>
-            <li><a href="/#partner">Unternehmer werden</a></li>
           </ul>
         </div>
 
-        <div class="hp-footer-col">
-          <h4>Partner</h4>
-          <ul class="hp-footer-nav">
-            <li><a href="/#partner">Partner werden</a></li>
-            <li><a href="/partner/anfrage-status">Anfragestatus</a></li>
-            <li>
-              <a href="https://panel.onroda.de/" data-partner-login-gate rel="noopener noreferrer">Partner-Login</a>
-            </li>
-          </ul>
-        </div>
 
         <div class="hp-footer-col">
-          <h4>Plattform</h4>
+          <h4>ONRODA</h4>
           <ul class="hp-footer-nav">
             <li><a href="/#faq">FAQ</a></li>
             <li><a href="/ueber-onroda">Über ONRODA</a></li>
-            <li><a href="/#partner">Partneranfrage</a></li>
           </ul>
         </div>
       </div>
@@ -997,52 +550,6 @@
       </svg>
     </span>
   </a>
-
-  <div
-    id="hp-partner-login-gate"
-    class="hp-motion-modal hp-partner-login-gate"
-    hidden
-    aria-hidden="true"
-    role="dialog"
-    aria-modal="true"
-    aria-labelledby="hp-partner-login-gate-title"
-  >
-    <button type="button" class="hp-motion-modal__backdrop" data-partner-login-gate-close aria-label="Dialog schließen"></button>
-    <div class="hp-motion-modal__panel" role="document">
-      <header class="hp-motion-modal__head">
-        <div>
-          <h2 id="hp-partner-login-gate-title">Partner-Login</h2>
-        </div>
-        <button type="button" class="hp-motion-modal__close" data-partner-login-gate-close aria-label="Schließen">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-            <path d="M18 6 6 18" /><path d="m6 6 12 12" />
-          </svg>
-        </button>
-      </header>
-      <div class="hp-motion-modal__body">
-        <p class="hp-partner-login-gate__lead">
-          <strong>Willkommen im Partnerportal</strong>
-        </p>
-        <p class="hp-partner-login-gate__hint">
-          Verwalten Sie Buchungen schnell, sicher und zentral.
-        </p>
-        <div class="hp-partner-login-gate__box">
-          <p class="hp-partner-login-gate__box-title">Interesse an einer Zusammenarbeit?</p>
-          <p class="hp-partner-login-gate__box-text">
-            Verbinden Sie Ihr Hotel, Unternehmen oder Ihre Praxis mit ONRODA und buchen Sie Fahrten
-            schnell und unkompliziert.
-          </p>
-          <div class="hp-partner-login-gate__actions">
-            <a class="hp-btn-primary" href="https://panel.onroda.de/" rel="noopener noreferrer">
-              Zum Partner-Portal
-            </a>
-            <a class="hp-link" href="https://onroda.de/">Zur Webseite</a>
-            <a class="hp-link" href="https://onroda.de/#partner">Partner werden</a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
 
   <script src="/script.js?v=chauffeur-2"></script>
   <script src="/analytics.js" defer></script>
