@@ -7,10 +7,10 @@
   <!-- Öffentliche API (Partneranfrage). Für lokale Tests z. B. http://127.0.0.1:3000/api setzen. -->
   <meta name="onroda-public-api-base" content="https://api.onroda.de/api" />
   <link rel="icon" type="image/png" href="/onroda-logo-transparent.png" />
-  <title>ONRODA – Taxi, Flughafentransfer &amp; Geschäftsreisen in Baden-Württemberg</title>
+  <title>ONRODA – Persönlicher Chauffeur in Stuttgart</title>
   <meta
     name="description"
-    content="ONRODA vermittelt Taxi, Flughafentransfers zum Pauschalpreis, Geschäftsreisen und Krankenfahrten in Stuttgart, Esslingen, Leinfelden-Echterdingen und ganz Baden-Württemberg."
+    content="Persönlicher Chauffeurservice mit Vedat Öztürk. Flughafentransfers und geplante Direktfahrten ab Stuttgart und Umgebung anfragen."
   />
   <link rel="stylesheet" href="/onroda-brand.css" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -65,12 +65,36 @@
   </header>
 
   <main id="main-content">
-  <section class="ride-hero" id="top" aria-labelledby="ride-hero-title">
+  <section class="chauffeur" id="top" aria-labelledby="chauffeur-title">
+    <div class="chauffeur-intro">
+      <p class="chauffeur-name">Vedat Öztürk</p>
+      <h1 id="chauffeur-title">Ihr persönlicher Chauffeur.</h1>
+      <p class="chauffeur-lead">Flughafentransfers und geplante Direktfahrten ab Stuttgart und Umgebung. Ich fahre Sie persönlich.</p>
+    </div>
+
+    <div class="chauffeur-booking">
+      <h2>Fahrt anfragen</h2>
+      <p>Für ausgewählte Strecken ist ein Festpreis möglich. Ich bestätige Ihnen den Preis und die Verfügbarkeit vor der Buchung.</p>
+      <form id="chauffeur-request" hidden>
+        <div class="chauffeur-fields">
+          <label>Abholort<input name="pickup" type="text" required maxlength="200" /></label>
+          <label>Ziel<input name="destination" type="text" required maxlength="200" /></label>
+          <label>Datum<input name="date" type="date" required /></label>
+          <label>Uhrzeit<input name="time" type="time" required /></label>
+        </div>
+        <button type="submit">Anfrage per E-Mail</button>
+      </form>
+      <noscript><a href="mailto:info@onroda.de?subject=Chauffeurfahrt%20anfragen">Anfrage per E-Mail</a></noscript>
+      <a class="chauffeur-price" href="/fixpreise/#fixpreis-calculator">Festpreis vorab prüfen <span aria-hidden="true">→</span></a>
+    </div>
+  </section>
+
+  <section class="ride-hero" id="plattform" aria-labelledby="ride-hero-title">
     <div class="ride-hero-inner">
       <div class="ride-hero-copy">
         <div id="homepage-placeholders-root" aria-live="polite"></div>
         <p class="ride-eyebrow">Stuttgart · Esslingen · Baden-Württemberg</p>
-        <h1 id="ride-hero-title">Deine Fahrt.<br><em>Einfach geregelt.</em></h1>
+        <h2 id="ride-hero-title">Deine Fahrt.<br><em>Einfach geregelt.</em></h2>
         <p class="ride-hero-lead">Taxi vermitteln. Flughafentransfers zum Pauschalpreis. Geschäftsreisen entspannt organisieren.</p>
         <div class="ride-booking-card" aria-label="Fahrt planen">
           <div class="ride-booking-top"><span class="ride-car-icon" aria-hidden="true">↗</span><strong>Wohin darf es gehen?</strong></div>

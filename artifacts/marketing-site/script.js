@@ -2029,3 +2029,27 @@
         }
       });
     }
+
+(function initChauffeurRequest() {
+  const form = document.getElementById("chauffeur-request");
+  if (!form) return;
+
+  form.addEventListener("submit", function (event) {
+    event.preventDefault();
+    const details = new FormData(form);
+    const date = details.get("date").split("-").reverse().join(".");
+    const body = [
+      "Guten Tag, ich möchte einen Festpreis für folgende Fahrt anfragen:",
+      "",
+      "Abholort: " + details.get("pickup").trim(),
+      "Ziel: " + details.get("destination").trim(),
+      "Datum: " + date,
+      "Uhrzeit: " + details.get("time"),
+    ].join("\r\n");
+    window.location.href = "mailto:info@onroda.de?subject=" +
+      encodeURIComponent("Festpreisanfrage für eine Chauffeurfahrt") +
+      "&body=" + encodeURIComponent(body);
+  });
+
+  form.hidden = false;
+})();
