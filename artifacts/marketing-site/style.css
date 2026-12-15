@@ -5377,3 +5377,35 @@ body.chauffeur-home {
     grid-template-columns: minmax(0, 1fr);
   }
 }
+
+.chauffeur-home.hp-site-v2 .hp-nav .hp-nav-link {
+  border-radius: .65rem;
+  transition: background-color 140ms ease, color 140ms ease;
+}
+
+.chauffeur-home.hp-site-v2 .hp-nav .hp-nav-link:hover,
+.chauffeur-home.hp-site-v2 .hp-nav .hp-nav-link:focus-visible {
+  background: #2b2d32;
+  color: #fff;
+}
+
+.chauffeur-home.hp-site-v2 .hp-nav .hp-nav-link[aria-current="location"] {
+  background: #3a2026;
+  color: #fff;
+  box-shadow: inset 0 -2px #ff5265;
+}
+
+.chauffeur-home.hp-site-v2 .hp-nav .hp-nav-link:focus-visible {
+  outline: 2px solid #ff7584;
+  outline-offset: 2px;
+}
+
+.chauffeur-home :is(#flughafentransfer, #unternehmen, #care) {
+  scroll-margin-top: 6rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .chauffeur-home.hp-site-v2 .hp-nav .hp-nav-link {
+    transition: none;
+  }
+}
