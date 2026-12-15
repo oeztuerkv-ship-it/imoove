@@ -5094,137 +5094,131 @@
       }
     }
 
+body.chauffeur-home {
+  background: #141518;
+  color: #f7f7f8;
+}
+
+.chauffeur-home.hp-site-v2 .hp-header,
+.chauffeur-home.hp-site-v2 .hp-nav {
+  background: #141518;
+  border-color: #33343a;
+}
+
+.chauffeur-home.hp-site-v2 .hp-nav-link {
+  color: #eeeef0;
+}
+
+.chauffeur-home .hp-header .hp-brand-logo {
+  background: #fff;
+  border-radius: .35rem;
+}
+
+.chauffeur-home .hp-nav-toggle-bar {
+  background: #f7f7f8;
+}
+
 .chauffeur {
-  background: linear-gradient(90deg, #17191c 8%, #17191ce8 34%, #17191c70 100%),
+  background: linear-gradient(90deg, #121316 8%, #121316e0 35%, #12131618 100%),
     #17191c url("/images/e-klasse-kombi-flughafen.jpg") center 55% / cover no-repeat;
   color: #fff;
-  padding: clamp(2.5rem, 7vw, 6.5rem) 1.25rem;
+  padding: clamp(5rem, 11vw, 11rem) 1.5rem;
 }
 
 .chauffeur-layout {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 31rem);
-  align-items: center;
-  gap: clamp(2rem, 7vw, 7rem);
   max-width: 77rem;
   margin-inline: auto;
 }
 
 .chauffeur-name {
-  margin: 0 0 .75rem;
+  margin: 0 0 1.125rem;
+  color: #e3e3e6;
   font-weight: 600;
 }
 
 .chauffeur h1 {
   margin: 0;
-  font-size: clamp(2.65rem, 6vw, 5.3rem);
-  line-height: 1;
-  letter-spacing: -.055em;
-  text-wrap: balance;
+  font-size: clamp(2.85rem, 7vw, 6.25rem);
+  line-height: .99;
+  letter-spacing: -.06em;
 }
 
 .chauffeur-lead {
-  max-width: 27rem;
-  margin: 1.15rem 0 0;
-  color: #f0f0f1;
-  font-size: clamp(1.05rem, 2vw, 1.3rem);
-  line-height: 1.5;
+  max-width: 28rem;
+  margin: 1.35rem 0 1.75rem;
+  color: #ededf0;
+  font-size: clamp(1.05rem, 2vw, 1.25rem);
+  line-height: 1.55;
 }
 
-.chauffeur-booking {
-  padding: clamp(1.25rem, 3vw, 2rem);
-  border-radius: 1.25rem;
-  background: #fff;
-  color: #17191c;
-  color-scheme: light;
+.chauffeur-home .chauffeur-app-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 3rem;
+  padding: .8rem 1.125rem;
+  border-radius: .5rem;
+  background: var(--onroda-red, #d5001c);
+  color: #fff;
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.chauffeur-home .chauffeur-app-link:hover {
+  background: #b30018;
+  color: #fff;
+}
+
+.chauffeur-home .ride-section-heading h2,
+.chauffeur-home .ride-service-copy h3 {
+  color: #f7f7f8;
+}
+
+.chauffeur-home .ride-service-card {
+  background: #202126;
+  border-color: #37383f;
+}
+
+.chauffeur-home .ride-service-copy p {
+  color: #d5d5da;
+}
+
+.chauffeur-contact {
+  padding: clamp(2.5rem, 6vw, 5rem) 1.5rem;
+  background: #202126;
   scroll-margin-top: 6rem;
 }
 
-.chauffeur-booking h2 {
-  margin: 0 0 1.25rem;
-  font-size: 1.65rem;
+.chauffeur-contact-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  max-width: 77rem;
+  margin-inline: auto;
+}
+
+.chauffeur-contact h2 {
+  margin: 0 0 .65rem;
+  font-size: clamp(1.75rem, 4vw, 2.6rem);
   letter-spacing: -.035em;
 }
 
-.chauffeur-fields {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 1rem;
+.chauffeur-contact p {
+  max-width: 36rem;
+  margin: 0;
+  color: #e0e0e4;
 }
 
-.chauffeur-fields label {
-  display: grid;
-  gap: .375rem;
-  min-width: 0;
-  font-size: .9rem;
-  font-weight: 600;
-}
-
-.chauffeur-fields input {
-  width: 100%;
-  min-width: 0;
-  min-height: 3rem;
-  padding: .5rem .75rem;
-  border: 1px solid #86868b;
-  border-radius: .6rem;
-  background: #fff;
-  color: inherit;
-  font: inherit;
-}
-
-.chauffeur-actions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: .75rem;
-  margin-top: 1.25rem;
-}
-
-.chauffeur-actions button {
-  flex: 1 1 9rem;
-  min-height: 3rem;
-  padding: .65rem .85rem;
-  border: 1px solid transparent;
-  border-radius: .6rem;
-  background: var(--ride-red, #d5001c);
-  color: #fff;
-  font: inherit;
-  font-weight: 600;
-  cursor: pointer;
-}
-
-.chauffeur-actions button:disabled {
-  opacity: .7;
-  cursor: wait;
-}
-
-.chauffeur-actions .chauffeur-secondary {
-  border-color: #b6b6b9;
-  background: #fff;
-  color: #17191c;
-}
-
-.chauffeur-note {
-  margin: .85rem 0 0;
-  color: #515154;
-  font-size: .85rem;
-}
-
-.chauffeur :focus-visible {
-  outline: 2px solid #d5001c;
-  outline-offset: 3px;
+.chauffeur-home :is(.chauffeur, .chauffeur-contact) a:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 4px;
 }
 
 @media (max-width: 48rem) {
-  .chauffeur-layout {
-    grid-template-columns: minmax(0, 1fr);
-  }
   .chauffeur {
-    background-position: center, center top;
-  }
-}
-
-@media (max-width: 26rem) {
-  .chauffeur-fields {
-    grid-template-columns: minmax(0, 1fr);
+    background-image: linear-gradient(90deg, #121316ee, #12131680),
+      url("/images/e-klasse-kombi-flughafen.jpg");
+    background-position: center, 62% center;
   }
 }

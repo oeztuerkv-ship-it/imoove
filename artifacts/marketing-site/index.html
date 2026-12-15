@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="google-site-verification" content="1VVjxeyQDYqbFTaErEMn7FRy6eNXDcsmpAsIFYOuAYU" />
-  <!-- Öffentliche API für die Festpreisprüfung. Für lokale Tests z. B. http://127.0.0.1:3000/api setzen. -->
+  <!-- Öffentliche ONRODA API. Für lokale Tests z. B. http://127.0.0.1:3000/api setzen. -->
   <meta name="onroda-public-api-base" content="https://api.onroda.de/api" />
   <link rel="icon" type="image/png" href="/onroda-logo-transparent.png" />
   <title>ONRODA – Persönlicher Chauffeur in Stuttgart</title>
@@ -20,7 +20,7 @@
     rel="stylesheet"
   />
 
-  <link rel="stylesheet" href="/style.css?v=chauffeur-3" />
+  <link rel="stylesheet" href="/style.css?v=chauffeur-4" />
   <link rel="stylesheet" href="/home-2026.css?v=20261031-images-2" />
   <link rel="preload" as="image" href="/images/e-klasse-kombi-flughafen.jpg" />
   <link rel="stylesheet" href="/site-2026.css?v=20261031-5" />
@@ -28,7 +28,7 @@
   <link rel="stylesheet" href="/home-refinement.css?v=20261031-2" />
 </head>
 
-<body class="hp-home-v2 hp-site-v2">
+<body class="hp-home-v2 hp-site-v2 chauffeur-home">
   <a class="ride-skip-link" href="#main-content">Zum Inhalt</a>
   <header class="hp-header" id="site-header">
     <div class="hp-wrap hp-header-inner">
@@ -37,13 +37,12 @@
       </a>
 
       <nav class="hp-nav" id="site-primary-nav" aria-label="Hauptnavigation">
-        <a class="hp-nav-link" href="#fahrt-anfragen">Fahrt anfragen</a>
-        <a class="hp-nav-link" href="/fixpreise/">Flughafentransfer</a>
+        <a class="hp-nav-link" href="#flughafentransfer">Flughafentransfer</a>
         <a class="hp-nav-link" href="/#unternehmen">Geschäftsreisen</a>
         <a class="hp-nav-link" href="/#care">Krankenfahrten</a>
       </nav>
       <div class="hp-header-actions">
-        <a class="ride-header-download" href="/#jetzt-buchen" aria-label="ONRODA App herunterladen"><span class="site-download-full" aria-hidden="true">App herunterladen</span><span class="site-download-short" aria-hidden="true">App laden</span></a>
+        <a class="ride-header-download" href="/#jetzt-buchen" aria-label="Kontakt über die ONRODA App"><span class="site-download-full" aria-hidden="true">Kontakt per App</span><span class="site-download-short" aria-hidden="true">ONRODA App</span></a>
       </div>
 
       <div class="hp-header-tools">
@@ -62,27 +61,9 @@
     <div class="chauffeur-layout">
       <div class="chauffeur-intro">
         <p class="chauffeur-name">Vedat Öztürk · Stuttgart</p>
-        <h1 id="chauffeur-title">Ihr persönlicher Chauffeur.</h1>
-        <p class="chauffeur-lead">Flughafentransfers und geplante Direktfahrten ab Stuttgart und Umgebung.</p>
-      </div>
-
-      <div class="chauffeur-booking" id="fahrt-anfragen">
-        <h2>Fahrt planen</h2>
-        <form id="fixpreis-calc-form" hidden>
-          <div class="chauffeur-fields">
-            <label>Abholort<input id="fixpreis-calc-from" name="pickup" type="text" required maxlength="200" /></label>
-            <label>Ziel<input id="fixpreis-calc-to" name="destination" type="text" required maxlength="200" /></label>
-            <label>Datum<input name="date" type="date" required /></label>
-            <label>Uhrzeit<input name="time" type="time" required /></label>
-          </div>
-          <div class="chauffeur-actions">
-            <button type="submit" id="fixpreis-calc-submit">Festpreis prüfen</button>
-            <button type="button" class="chauffeur-secondary" id="chauffeur-email">Per E-Mail anfragen</button>
-          </div>
-          <p class="chauffeur-note">Für geeignete Strecken. Preis und Verfügbarkeit bestätige ich persönlich.</p>
-        </form>
-        <div class="hp-fixpreis-calc-result" id="fixpreis-calc-result" hidden role="status"></div>
-        <noscript><a href="mailto:info@onroda.de?subject=Chauffeurfahrt%20anfragen">Fahrt per E-Mail anfragen</a></noscript>
+        <h1 id="chauffeur-title">Ihr persönlicher<br />Chauffeur.</h1>
+        <p class="chauffeur-lead">Zum Flughafen, zum Geschäftstermin oder zu Ihrem privaten Anlass. Ich fahre Sie persönlich ab Stuttgart und Umgebung.</p>
+        <a class="chauffeur-app-link" href="#jetzt-buchen">Kontakt über die ONRODA App</a>
       </div>
     </div>
   </section>
@@ -90,11 +71,10 @@
   <section class="ride-occasions" id="services" aria-labelledby="ride-occasions-title">
     <div class="ride-section-heading"><div><h2 id="ride-occasions-title"><span id="fuer-wen">Unsere Fahrten</span></h2></div></div>
     <div class="ride-service-grid">
-      <a class="ride-service-card" href="/fixpreise/"><div class="ride-service-image ride-service-image-airport" role="img" aria-label="Flughafentransfer mit Gepäck"></div><div class="ride-service-copy"><div><h3>Flughafentransfer</h3><p>Pauschalpreis vor der Buchung prüfen.</p></div><span aria-hidden="true">↗</span></div></a>
+      <article class="ride-service-card" id="flughafentransfer"><div class="ride-service-image ride-service-image-airport" role="img" aria-label="Flughafentransfer mit Gepäck"></div><div class="ride-service-copy"><div><h3>Flughafentransfer</h3><p>Geplante Abholung für Ihre An- oder Abreise.</p></div></div></article>
       <a class="ride-service-card" href="#unternehmen"><div class="ride-service-image ride-service-image-business" role="img" aria-label="Geschäftsreisender im Fahrzeug"></div><div class="ride-service-copy"><div><h3>Geschäftsreisen</h3><p>Für Termine, Teams und Gäste.</p></div><span aria-hidden="true">↗</span></div></a>
       <a class="ride-service-card" href="#care"><div class="ride-service-image ride-service-image-care" role="img" aria-label="Unterstützung auf dem Weg zum Arzttermin"></div><div class="ride-service-copy"><div><h3>Krankenfahrten</h3><p>Unterstützung bei der Organisation.</p></div><span aria-hidden="true">↗</span></div></a>
     </div>
-    <p class="ride-region-detail">Stuttgart, Esslingen, Leinfelden-Echterdingen, Filderstadt und darüber hinaus: Wir vermitteln Fahrten in ganz Baden-Württemberg.</p>
   </section>
 
   <section class="hp-section hp-section--muted hp-care" id="care" aria-labelledby="care-title">
@@ -185,159 +165,19 @@
         </ul>
 
         <div class="hp-enterprise__actions">
-          <a class="hp-btn-primary" href="mailto:info@onroda.de?subject=Gesch%C3%A4ftsfahrt%20anfragen">Geschäftsfahrt anfragen</a>
+          <a class="hp-btn-primary" href="#jetzt-buchen">Geschäftsfahrt per App anfragen</a>
         </div>
       </div>
     </div>
   </section>
 
-  <section
-    class="hp-app-download app-download-section"
-    id="jetzt-buchen"
-    aria-labelledby="app-download-heading"
-    data-app-active-tab="taxi"
-  >
-    <div class="hp-wrap hp-app-download__grid">
-      <div class="hp-app-download__copy">
-        <div class="hp-app-download__badge hp-reveal" data-reveal-order="0">
-          <span class="hp-app-download__badge-icon" aria-hidden="true">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <rect x="5" y="2" width="14" height="20" rx="2" /><path d="M12 18h.01" />
-            </svg>
-          </span>
-          <span class="hp-app-download__badge-text">Mobile App</span>
-        </div>
-        <h2 id="app-download-heading" class="hp-app-download__title hp-reveal" data-reveal-order="1">
-          Deine Fahrt. <span class="hp-app-download__title-accent">In einer App.</span>
-        </h2>
-        <p class="hp-app-download__lead hp-reveal" data-reveal-order="2">
-          Anfragen, Fahrerstatus und Fahrtdetails – einfach auf deinem iPhone.
-        </p>
-
-        <div class="hp-app-download__tabs hp-reveal" data-reveal-order="3" role="tablist" aria-label="App-Bereiche">
-          <button type="button" class="hp-app-download__tab is-active" role="tab" aria-selected="true" data-app-tab="taxi" id="app-tab-taxi">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-2-3-2-3 2-3 2-2.7.6-4.5 1.1C5.2 10.3 4.5 11.1 4 12v3c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/></svg>
-            Taxi
-          </button>
-          <button type="button" class="hp-app-download__tab" role="tab" aria-selected="false" data-app-tab="medical" id="app-tab-medical">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
-            Krankenfahrten
-          </button>
-        </div>
-
-        <ul class="hp-app-download__features">
-          <li class="hp-app-download__feature hp-reveal" data-reveal-order="4">
-            <span class="hp-app-download__feature-icon" aria-hidden="true">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
-            </span>
-            <div class="hp-app-download__feature-copy">
-              <strong>Live-Tracking</strong>
-              <span>Verfolge deine Fahrt in Echtzeit.</span>
-            </div>
-          </li>
-          <li class="hp-app-download__feature hp-reveal" data-reveal-order="5">
-            <span class="hp-app-download__feature-icon" aria-hidden="true">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
-            </span>
-            <div class="hp-app-download__feature-copy">
-              <strong>Fahrerstatus &amp; ETA</strong>
-              <span>Sieh, wann dein Fahrer eintrifft.</span>
-            </div>
-          </li>
-          <li class="hp-app-download__feature hp-reveal" data-reveal-order="6" data-app-feature="medical">
-            <span class="hp-app-download__feature-icon" aria-hidden="true">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
-            </span>
-            <div class="hp-app-download__feature-copy">
-              <strong>Krankenfahrten digital verwalten</strong>
-              <span>Transportschein-Scan, Status &amp; Unterlagen.</span>
-            </div>
-          </li>
-          <li class="hp-app-download__feature hp-reveal" data-reveal-order="7" data-app-feature="medical">
-            <span class="hp-app-download__feature-icon" aria-hidden="true">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-            </span>
-            <div class="hp-app-download__feature-copy">
-              <strong>Genehmigungsstatus nachvollziehen</strong>
-              <span>Behalte den Genehmigungsstatus im Blick.</span>
-            </div>
-          </li>
-          <li class="hp-app-download__feature hp-reveal" data-reveal-order="8" data-app-feature="medical">
-            <span class="hp-app-download__feature-icon" aria-hidden="true">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="5" r="2"/><path d="M7 20h10"/><path d="M9 20v-6a3 3 0 0 1 6 0v6"/></svg>
-            </span>
-            <div class="hp-app-download__feature-copy">
-              <strong>Rollstuhl &amp; Sonderbedarf</strong>
-              <span>Bedarf angeben – wir kümmern uns.</span>
-            </div>
-          </li>
-          <li class="hp-app-download__feature hp-reveal" data-reveal-order="9">
-            <span class="hp-app-download__feature-icon" aria-hidden="true">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 6h8M8 10h8M8 14h5"/></svg>
-            </span>
-            <div class="hp-app-download__feature-copy">
-              <strong>Taxameter &amp; Fahrtdetails</strong>
-              <span>Transparente Preise und digitale Belege.</span>
-            </div>
-          </li>
-        </ul>
+  <section class="chauffeur-contact" id="jetzt-buchen" aria-labelledby="app-download-heading">
+    <div class="chauffeur-contact-inner" id="kontakt">
+      <div id="prozess">
+        <h2 id="app-download-heading">Kontakt über die ONRODA App</h2>
+        <p id="faq">Schreiben Sie mir in der App unter <strong>Hilfe &amp; Support</strong>. Geben Sie Ihren Abholort, Ihr Ziel und Ihren Wunschtermin an.</p>
       </div>
-
-      <aside class="hp-app-download__device ride-app-overview" aria-label="Funktionsübersicht der ONRODA App">
-        <div class="ride-app-overview-head"><img src="/onroda-logo-transparent.png" width="110" height="42" alt="ONRODA" loading="lazy" /><span>Deine Fahrt im Blick</span></div>
-        <ol class="ride-app-overview-steps">
-          <li><span>01</span><div><strong>Fahrt anfragen</strong><p>Abholort, Ziel und Zeitpunkt wählen.</p></div></li>
-          <li><span>02</span><div><strong>Fahrer verfolgen</strong><p>Status und Ankunft in der App ansehen.</p></div></li>
-          <li><span>03</span><div><strong>Fahrtdetails ansehen</strong><p>Informationen und digitale Belege behalten.</p></div></li>
-        </ol>
-        <p class="ride-app-overview-note">Taxi und Krankenfahrten in der ONRODA App.</p>
-      </aside>
-
-      <div class="hp-app-download__cta">
-        <div class="hp-store-links hp-reveal" data-reveal-order="10">
-          <a
-            class="hp-store-badge hp-store-badge--apple"
-            id="app-download-app-store"
-            href="https://apps.apple.com/de/app/onroda/id6773487513"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="Laden im App Store"
-          >
-            <img src="/app-store-badge-de.svg" width="120" height="40" alt="" decoding="async" />
-          </a>
-          <span
-            class="hp-store-badge hp-store-badge--google hp-store-badge--soon"
-            aria-label="Google Play folgt in Kürze"
-            title="Demnächst bei Google Play"
-          >
-            <img src="/google-play-badge-de.svg" width="135" height="40" alt="" decoding="async" />
-          </span>
-        </div>
-        <p class="hp-app-download__social">
-          <a class="hp-instagram-link" href="https://www.instagram.com/onroda_taxi/" target="_blank" rel="noopener noreferrer" aria-label="Folge ONRODA auf Instagram">
-            <img class="hp-instagram-icon" src="/instagram-logo.jpg" width="28" height="28" alt="" decoding="async" />
-            @onroda_taxi auf Instagram
-          </a>
-        </p>
-      </div>
-    </div>
-  </section>
-
-  <section class="hp-section hp-section--muted" id="faq" aria-labelledby="chauffeur-faq-title">
-    <div class="hp-wrap" id="prozess">
-      <div class="hp-section-head">
-        <h2 id="chauffeur-faq-title">Vor der Fahrt</h2>
-      </div>
-      <div class="hp-faq-list">
-        <details class="hp-faq-item">
-          <summary>Wie frage ich eine Fahrt an?</summary>
-          <p>Tragen Sie oben Abholort, Ziel, Datum und Uhrzeit ein. Über die E-Mail-Anfrage schicken Sie mir Ihre Fahrtdaten. Ich melde mich mit der Verfügbarkeit zurück.</p>
-        </details>
-        <details class="hp-faq-item">
-          <summary>Wann steht der Festpreis fest?</summary>
-          <p>Für geeignete Strecken zeigt der Rechner einen voraussichtlichen Festpreis an. Den verbindlichen Preis bestätige ich Ihnen persönlich vor der Buchung.</p>
-        </details>
-      </div>
+      <a class="chauffeur-app-link" href="https://apps.apple.com/de/app/onroda/id6773487513">ONRODA für iPhone laden</a>
     </div>
   </section>
   </main>
@@ -399,7 +239,7 @@
         <div class="hp-footer-col">
           <h4>ONRODA</h4>
           <ul class="hp-footer-nav">
-            <li><a href="/#faq">FAQ</a></li>
+            <li><a href="/#jetzt-buchen">Kontakt per App</a></li>
             <li><a href="/ueber-onroda">Über ONRODA</a></li>
           </ul>
         </div>
@@ -551,7 +391,7 @@
     </span>
   </a>
 
-  <script src="/script.js?v=chauffeur-2"></script>
+  <script src="/script.js?v=chauffeur-4"></script>
   <script src="/analytics.js" defer></script>
 </body>
 </html>
