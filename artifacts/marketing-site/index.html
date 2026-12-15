@@ -20,7 +20,7 @@
     rel="stylesheet"
   />
 
-  <link rel="stylesheet" href="/style.css?v=chauffeur-5" />
+  <link rel="stylesheet" href="/style.css?v=chauffeur-6" />
   <link rel="stylesheet" href="/home-2026.css?v=20261031-images-2" />
   <link rel="preload" as="image" href="/images/e-klasse-kombi-flughafen.jpg" />
   <link rel="stylesheet" href="/site-2026.css?v=20261031-5" />
@@ -68,6 +68,32 @@
           <a class="chauffeur-message-link" href="https://wa.me/4917684229016">Nachricht schreiben</a>
         </div>
       </div>
+    </div>
+  </section>
+
+  <section class="chauffeur-contact" id="fahrt-anfragen" aria-labelledby="fahrt-anfragen-title">
+    <div class="chauffeur-contact-inner chauffeur-request">
+      <div class="chauffeur-request-card">
+        <h2 id="fahrt-anfragen-title">Fahrt anfragen</h2>
+        <p>Wohin darf ich Sie fahren?</p>
+        <form class="chauffeur-request-form" id="chauffeur-request" hidden>
+          <label class="chauffeur-request-route">Abholort<input name="pickup" type="text" placeholder="Adresse, Hotel oder Flughafen" required maxlength="200" /></label>
+          <label class="chauffeur-request-route">Ziel<input name="destination" type="text" placeholder="Adresse oder Zielort" required maxlength="200" /></label>
+          <label>Datum<input name="date" type="date" required /></label>
+          <label>Uhrzeit<input name="time" type="time" required /></label>
+          <button class="chauffeur-app-link" type="submit">Anfrage in WhatsApp öffnen</button>
+        </form>
+        <noscript><a class="chauffeur-app-link" href="https://wa.me/4917684229016">Fahrt per WhatsApp anfragen</a></noscript>
+      </div>
+      <aside class="chauffeur-request-card chauffeur-request-guide" aria-labelledby="chauffeur-guide-title">
+        <h3 id="chauffeur-guide-title">So geht es weiter</h3>
+        <ol>
+          <li>Fahrtdaten eingeben.</li>
+          <li>Die vorbereitete Anfrage in WhatsApp senden.</li>
+          <li>Ich melde mich persönlich zur Verfügbarkeit zurück.</li>
+        </ol>
+        <a class="chauffeur-message-link" href="https://wa.me/4917684229016">Direkt mit Vedat schreiben</a>
+      </aside>
     </div>
   </section>
 
@@ -171,23 +197,6 @@
           <a class="hp-btn-primary" href="#fahrt-anfragen">Geschäftsfahrt anfragen</a>
         </div>
       </div>
-    </div>
-  </section>
-
-  <section class="chauffeur-contact" id="fahrt-anfragen" aria-labelledby="fahrt-anfragen-title">
-    <div class="chauffeur-contact-inner chauffeur-request">
-      <div>
-        <h2 id="fahrt-anfragen-title">Fahrt anfragen</h2>
-        <p>Schicken Sie mir Ihre Fahrtdaten per WhatsApp. Ich melde mich persönlich zur Verfügbarkeit zurück.</p>
-      </div>
-      <form class="chauffeur-request-form" id="chauffeur-request" hidden>
-        <label>Abholort<input name="pickup" type="text" required maxlength="200" /></label>
-        <label>Ziel<input name="destination" type="text" required maxlength="200" /></label>
-        <label>Datum<input name="date" type="date" required /></label>
-        <label>Uhrzeit<input name="time" type="time" required /></label>
-        <button class="chauffeur-app-link" type="submit">In WhatsApp öffnen</button>
-      </form>
-      <noscript><a class="chauffeur-app-link" href="https://wa.me/4917684229016">Fahrt per WhatsApp anfragen</a></noscript>
     </div>
   </section>
 
