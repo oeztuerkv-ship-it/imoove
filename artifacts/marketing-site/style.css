@@ -5222,3 +5222,84 @@ body.chauffeur-home {
     background-position: center, 62% center;
   }
 }
+
+.chauffeur-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .75rem;
+}
+
+.chauffeur-home .chauffeur-message-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 3rem;
+  padding: .8rem 1.125rem;
+  border: 1px solid #b2b2b8;
+  border-radius: .5rem;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 650;
+}
+
+.chauffeur-home .chauffeur-message-link:hover {
+  background: #ffffff19;
+  color: #fff;
+}
+
+.chauffeur-request {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr);
+  align-items: start;
+  gap: clamp(1.5rem, 5vw, 4rem);
+}
+
+.chauffeur-request-form:not([hidden]) {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .9rem;
+}
+
+.chauffeur-request-form label {
+  display: grid;
+  gap: .4rem;
+  min-width: 0;
+  font-weight: 600;
+}
+
+.chauffeur-request-form input {
+  width: 100%;
+  min-width: 0;
+  min-height: 3rem;
+  padding: .55rem .7rem;
+  border: 1px solid #797981;
+  border-radius: .5rem;
+  background: #141518;
+  color: #fff;
+  color-scheme: dark;
+  font: inherit;
+}
+
+.chauffeur-request-form button {
+  justify-self: start;
+  grid-column: 1 / -1;
+  border: 0;
+  font: inherit;
+  cursor: pointer;
+}
+
+.chauffeur-request-form :focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 3px;
+}
+
+@media (max-width: 48rem) {
+  .chauffeur-request {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 25rem) {
+  .chauffeur-request-form:not([hidden]) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

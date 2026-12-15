@@ -2029,3 +2029,28 @@
         }
       });
     }
+
+(function initChauffeurWhatsAppRequest() {
+  const form = document.getElementById("chauffeur-request");
+  const contactLink = document.querySelector(".chauffeur-message-link");
+  if (!form || !contactLink) return;
+
+  form.addEventListener("submit", function (event) {
+    event.preventDefault();
+    const details = new FormData(form);
+    const date = details.get("date").split("-").reverse().join(".");
+    const message = [
+      "Hallo Vedat, ich möchte eine Chauffeurfahrt anfragen.",
+      "",
+      "Abholort: " + details.get("pickup").trim(),
+      "Ziel: " + details.get("destination").trim(),
+      "Datum: " + date,
+      "Uhrzeit: " + details.get("time"),
+    ].join("\n");
+    const chat = new URL(contactLink.href);
+    chat.searchParams.set("text", message);
+    window.location.assign(chat.href);
+  });
+
+  form.hidden = false;
+})();

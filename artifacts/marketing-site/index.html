@@ -20,7 +20,7 @@
     rel="stylesheet"
   />
 
-  <link rel="stylesheet" href="/style.css?v=chauffeur-4" />
+  <link rel="stylesheet" href="/style.css?v=chauffeur-5" />
   <link rel="stylesheet" href="/home-2026.css?v=20261031-images-2" />
   <link rel="preload" as="image" href="/images/e-klasse-kombi-flughafen.jpg" />
   <link rel="stylesheet" href="/site-2026.css?v=20261031-5" />
@@ -42,7 +42,7 @@
         <a class="hp-nav-link" href="/#care">Krankenfahrten</a>
       </nav>
       <div class="hp-header-actions">
-        <a class="ride-header-download" href="/#jetzt-buchen" aria-label="Kontakt über die ONRODA App"><span class="site-download-full" aria-hidden="true">Kontakt per App</span><span class="site-download-short" aria-hidden="true">ONRODA App</span></a>
+        <a class="ride-header-download" href="#fahrt-anfragen"><span class="site-download-full">Fahrt anfragen</span><span class="site-download-short" aria-hidden="true">Anfragen</span></a>
       </div>
 
       <div class="hp-header-tools">
@@ -63,7 +63,10 @@
         <p class="chauffeur-name">Vedat Öztürk · Stuttgart</p>
         <h1 id="chauffeur-title">Ihr persönlicher<br />Chauffeur.</h1>
         <p class="chauffeur-lead">Zum Flughafen, zum Geschäftstermin oder zu Ihrem privaten Anlass. Ich fahre Sie persönlich ab Stuttgart und Umgebung.</p>
-        <a class="chauffeur-app-link" href="#jetzt-buchen">Kontakt über die ONRODA App</a>
+        <div class="chauffeur-actions">
+          <a class="chauffeur-app-link" href="#fahrt-anfragen">Fahrt anfragen</a>
+          <a class="chauffeur-message-link" href="https://wa.me/4917684229016">Nachricht schreiben</a>
+        </div>
       </div>
     </div>
   </section>
@@ -165,9 +168,26 @@
         </ul>
 
         <div class="hp-enterprise__actions">
-          <a class="hp-btn-primary" href="#jetzt-buchen">Geschäftsfahrt per App anfragen</a>
+          <a class="hp-btn-primary" href="#fahrt-anfragen">Geschäftsfahrt anfragen</a>
         </div>
       </div>
+    </div>
+  </section>
+
+  <section class="chauffeur-contact" id="fahrt-anfragen" aria-labelledby="fahrt-anfragen-title">
+    <div class="chauffeur-contact-inner chauffeur-request">
+      <div>
+        <h2 id="fahrt-anfragen-title">Fahrt anfragen</h2>
+        <p>Schicken Sie mir Ihre Fahrtdaten per WhatsApp. Ich melde mich persönlich zur Verfügbarkeit zurück.</p>
+      </div>
+      <form class="chauffeur-request-form" id="chauffeur-request" hidden>
+        <label>Abholort<input name="pickup" type="text" required maxlength="200" /></label>
+        <label>Ziel<input name="destination" type="text" required maxlength="200" /></label>
+        <label>Datum<input name="date" type="date" required /></label>
+        <label>Uhrzeit<input name="time" type="time" required /></label>
+        <button class="chauffeur-app-link" type="submit">In WhatsApp öffnen</button>
+      </form>
+      <noscript><a class="chauffeur-app-link" href="https://wa.me/4917684229016">Fahrt per WhatsApp anfragen</a></noscript>
     </div>
   </section>
 
@@ -391,7 +411,7 @@
     </span>
   </a>
 
-  <script src="/script.js?v=chauffeur-4"></script>
+  <script src="/script.js?v=chauffeur-5"></script>
   <script src="/analytics.js" defer></script>
 </body>
 </html>
